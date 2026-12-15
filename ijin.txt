@@ -1,0 +1,4 @@
+# Daftar izin install kosong
+# Format: nama|ip-vps|tanggal-expired (YYYY-MM-DD)
+# Baris diawali # diabaikan.
+cahyo|191.222.33.211|2027-12-15
